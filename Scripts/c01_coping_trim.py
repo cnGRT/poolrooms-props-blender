@@ -3,7 +3,7 @@
 
 Convention: pool water side y<0, deck y>0, deck level z=0, module repeats along X.
 """
-import sys, os
+import sys, os, math
 sys.path.append(os.path.join(os.path.dirname(os.path.dirname(os.path.abspath(__file__))), "_lib"))
 import pool_lib as P
 

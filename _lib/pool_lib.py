@@ -294,7 +294,7 @@ def torus(name, R, r, loc=(0, 0, 0), axis='Z', maj=64, mino=16, mat=None,
         bmesh.ops.rotate(bm, cent=(0, 0, 0), matrix=Matrix.Rotation(math.pi / 2, 3, 'Y'),
                          verts=bm.verts)
     elif axis == 'Y':
-        bmesh.ops.rotate(bm, cent=(0, 0, 0), matrix=Matrix.Rotation(-math.pi / 2, 3, 'X'),
+        bmesh.ops.rotate(bm, cent=(0, 0, 0), matrix=Matrix.Rotation(math.pi / 2, 3, 'X'),
                          verts=bm.verts)
     Rm = Euler(rot, 'XYZ').to_matrix().to_4x4()
     bmesh.ops.transform(bm, matrix=Rm, verts=bm.verts)
